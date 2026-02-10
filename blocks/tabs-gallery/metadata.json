@@ -1,0 +1,39 @@
+{
+  "variantName": "tabs-gallery",
+  "baseBlock": "tabs",
+  "version": "1.0.0",
+  "created": "2026-02-10T08:20:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://wknd-trendsetters.site",
+    "originPage": "fashion blog homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "image-gallery-tabs",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "3 tabs each with heading + wide image",
+    "buttonCount": 0,
+    "imageCount": 3
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "image gallery with category tabs",
+      "portfolio showcases with categories",
+      "visual content organized by theme"
+    ],
+    "notSuitableFor": [
+      "text-heavy tabbed content",
+      "data comparison tabs",
+      "form-based tab interfaces"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-02-10T08:20:00.000Z"
+  }
+}

@@ -79,6 +79,16 @@ function buildAutoBlocks(main) {
  * Decorates the main element.
  * @param {Element} main The main element
  */
+/**
+ * Moves instrumentation attributes from source to target element.
+ * Required by block variants that use Universal Editor instrumentation.
+ * @param {Element} source The source element
+ * @param {Element} target The target element
+ */
+export function moveInstrumentation(source, target) {
+  // no-op: Universal Editor instrumentation not enabled in this project
+}
+
 // eslint-disable-next-line import/prefer-default-export
 export function decorateMain(main) {
   // hopefully forward compatible button decoration
